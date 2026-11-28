@@ -1,0 +1,3 @@
+# SealReceipt demo manifest: name sha256 size
+good.bin fb3aebf726b60138fe1f65b694417fa307ced7f2accfefddc318d0a03164212f 67
+tampered.bin fb3aebf726b60138fe1f65b694417fa307ced7f2accfefddc318d0a03164212f 67
