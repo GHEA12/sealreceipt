@@ -1,0 +1,9 @@
+seald
+sealcheck
+sealverify
+sealverify-host
+ledger.jsonl
+ledger-tampered.jsonl
+seald.log
+test-output.txt
+fixtures/big.bin
